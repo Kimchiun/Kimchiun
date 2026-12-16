@@ -5,7 +5,6 @@
 
 <img width="100%" alt="Chiun Kim — Beyond Testing" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1628,30:172e49,60:426b8c,85:8eb5d1,100:dcecf7&height=240&section=header&text=Chiun%20Kim&fontSize=68&fontColor=ffffff&fontAlignY=36&desc=B%20E%20Y%20O%20N%20D%20%20%20T%20E%20S%20T%20I%20N%20G&descSize=15&descAlignY=57&animation=fadeIn" />
 
-<sub>❄️ SEOUL, SOUTH KOREA · WINTER 2026</sub>
 
 <h2>I don't just test software.<br/>I build systems that test better.</h2>
 
