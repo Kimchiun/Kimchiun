@@ -1,756 +1,448 @@
 
 <!-- ================================================== -->
-<!-- CHIUN KIM | BEYOND TESTING                          -->
+<!-- CHIUN KIM · BEYOND TESTING                          -->
 <!-- Software Quality Engineering · Winter Edition      -->
 <!-- ================================================== -->
 
 <div align="center">
 
-<img width="100%" alt="Chiun Kim — Beyond Testing" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1628,25:172e49,50:345a78,75:8eb5d1,100:dcecf7&height=250&section=header&text=Chiun%20Kim&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=B%20E%20Y%20O%20N%20D%20%20%20T%20E%20S%20T%20I%20N%20G&descSize=16&descAlignY=57&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:101e32,25:203b56,50:345a78,75:8eb5d1,100:dcecf7&height=250&section=header&text=Chiun%20Kim&fontSize=70&fontColor=ffffff&fontAlignY=35&desc=B%20E%20Y%20O%20N%20D%20%20%20T%20E%20S%20T%20I%20N%20G&descSize=17&descAlignY=58&animation=fadeIn" alt="Chiun Kim — Beyond Testing"/>
 
 <sub>❄️ SOFTWARE QUALITY ENGINEERING · WINTER EDITION</sub>
 
-<h2>Think beyond defects.<br/>Build trust in quality.</h2>
+<h1>Think beyond defects.<br/>Build trust in quality.</h1>
 
-<p>
-<b>QA Engineer</b> &nbsp;·&nbsp;
-<b>Quality Strategy</b> &nbsp;·&nbsp;
-<b>Test Automation</b>
-</p>
+QA Engineer &nbsp;·&nbsp; Quality Strategy &nbsp;·&nbsp; Test Automation
 
-<p>
+<br/>
+
 <a href="https://www.qa-korea.com/">
-<img src="https://img.shields.io/badge/2026_QA_Korea_Conference-Speaker-345a78?style=for-the-badge&logoColor=white" alt="QA Korea Conference Speaker"/>
+  <img src="https://img.shields.io/badge/2026%20QA%20KOREA%20CONFERENCE-SPEAKER-345a78?style=for-the-badge&labelColor=172e49" alt="2026 QA Korea Conference Speaker"/>
 </a>
-</p>
+
+<br/><br/>
 
 <a href="mailto:rlacldns1123@naver.com">
-<img src="https://img.shields.io/badge/Email-172e49?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/Email-172e49?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
 </a>
 <a href="https://www.linkedin.com/in/chiun-kim">
-<img src="https://img.shields.io/badge/LinkedIn-426b8c?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <img src="https://img.shields.io/badge/LinkedIn-345a78?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
 </a>
 <a href="https://github.com/Kimchiun">
-<img src="https://img.shields.io/badge/GitHub-0b1628?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GitHub-101e32?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 <img src="https://komarev.com/ghpvc/?username=Kimchiun&label=Visitors&color=426b8c&style=flat-square" alt="Profile Visitors"/>
 
 <br/><br/>
 
-❄️ ────────── ✦ ────────── ❄️
+❄️ &nbsp; ────────── &nbsp; ✦ &nbsp; ────────── &nbsp; ❄️
 
 </div>
 
 <br/>
 
-<!-- ==================== ABOUT ==================== -->
+<!-- ==================== 01 / ABOUT ==================== -->
 
-## 01 &nbsp; / &nbsp; About Me
+<sub>01 / ABOUT ME</sub>
 
-<sub>QUALITY IS MORE THAN FINDING BUGS.</sub>
-
-<br/>
+## Quality is more than finding bugs.
 
 안녕하세요. **QA Engineer 김치운**입니다.
 
-현재 **AhnLab Blockchain Company**에서 블록체인 지갑과
-Web · Mobile 서비스의 품질을 담당하고 있습니다.
+제품을 이해하고, 위험을 발견하며,
+사용자에게 전달되는 품질을 고민합니다.
 
-제품의 요구사항과 사용자 경험을 이해하고,
-발생할 수 있는 리스크를 발견하며,
-팀이 신뢰할 수 있는 품질 기준을 만드는 일을 합니다.
+정해진 테스트를 수행하는 것보다
+**무엇을 검증해야 하는지, 무엇을 놓치고 있는지,
+현재의 품질을 충분히 신뢰할 수 있는지**에 집중합니다.
 
 블록체인, 핀테크, 디지털 트윈, 생성형 AI 등
 서로 다른 도메인에서 QA를 경험하며
-제품마다 다른 품질의 기준과 검증 방법을 고민해 왔습니다.
+제품의 특성에 맞는 품질 검증 방법을 고민해 왔습니다.
 
-정해진 테스트 케이스를 수행하는 것에서 그치지 않고,
-**왜 검증해야 하는지, 무엇을 놓치고 있는지,
-현재의 품질을 충분히 신뢰할 수 있는지** 고민합니다.
+현재 **AhnLab Blockchain Company**에서
+블록체인 지갑 서비스의 품질 검증과
+QA 업무 환경 개선을 담당하고 있습니다.
 
-자동화와 AI에도 관심이 많지만,
-기술 자체보다 그것을 통해 QA가
-**무엇을 더 잘할 수 있는지**에 집중합니다.
-
-<div align="center">
+기술은 더 좋은 품질을 만들기 위한 수단이며,
+QA 엔지니어의 본질은 제품에 대한 이해와 판단이라고 생각합니다.
 
 <br/>
 
-**Understand the product.**  
-**Question the assumptions.**  
-**Protect the experience.**
+> **Understand the product.**  
+> **Question the assumptions.**  
+> **Protect the experience.**
 
 <br/>
-
-</div>
 
 ---
 
-<!-- ==================== SPEAKING ==================== -->
-
-## 02 &nbsp; / &nbsp; Speaking & Community
-
-<sub>SHARING EXPERIENCES, NOT JUST KNOWLEDGE.</sub>
-
 <br/>
 
-<table>
-<tr>
-<td width="20%" align="center" valign="middle">
+<!-- ==================== 02 / SPEAKING ==================== -->
 
-<h1>2026</h1>
+<sub>02 / SPEAKING & COMMUNITY</sub>
 
-🎙️
+## Sharing experiences, not just knowledge.
 
-<br/>
+### 5th QA Korea Conference
 
-<b>SPEAKER</b>
-
-</td>
-<td width="80%" valign="top">
-
-<h3>5th QA Korea Conference</h3>
+<img src="https://img.shields.io/badge/2026-SPEAKER-345a78?style=for-the-badge&labelColor=172e49" alt="2026 Conference Speaker"/>
 
 <sub>September 5, 2026 · Session 4</sub>
 
-<br/><br/>
+<br/>
 
-<b>AI를 활용해 QA가 더 잘할 수 있는 것에 집중하기</b>
+**AI를 활용해 QA가 더 잘할 수 있는 것에 집중하기**
 
-<p>
 AI와 자체 테스트 관리 시스템을 활용하여
 반복적인 QA 업무를 효율화하고,
 QA 엔지니어가 제품 이해와 품질 판단에
-더 집중할 수 있도록 개선한 실무 사례를 발표했습니다.
-</p>
+더 집중할 수 있도록 개선한 실무 경험을 공유했습니다.
 
-<img src="https://img.shields.io/badge/AI--assisted_QA-172e49?style=flat-square"/>
-<img src="https://img.shields.io/badge/Test_Management-345a78?style=flat-square"/>
-<img src="https://img.shields.io/badge/Quality_Engineering-426b8c?style=flat-square"/>
+`AI-assisted QA` `Test Management` `Process Improvement`
 
-<br/><br/>
-
-<a href="https://www.qa-korea.com/">Official Conference Website ↗</a>
-
-</td>
-</tr>
-</table>
-
-> AI가 QA의 역할을 대신하는 것이 아니라,
-> QA가 더 중요한 일에 집중할 수 있도록 돕는 방법을 고민합니다.
-
----
-
-<!-- ==================== EXPERTISE ==================== -->
-
-## 03 &nbsp; / &nbsp; Quality Engineering
-
-<sub>MY APPROACH TO SOFTWARE QUALITY.</sub>
+[Official Conference Website ↗](https://www.qa-korea.com/)
 
 <br/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-<sub>01 — STRATEGY</sub>
-
-<h3>🛡️ Quality Strategy</h3>
-
-<b>Test what matters.</b>
-
-- 요구사항 분석 및 테스트 전략 수립
-- 리스크 기반 테스트 우선순위 결정
-- Smoke / Sanity / Regression Testing
-- 테스트 커버리지 및 품질 리스크 분석
-- 릴리즈 품질 검증 및 배포 판단 지원
-
-</td>
-<td width="50%" valign="top">
-
-<sub>02 — PRODUCT</sub>
-
-<h3>🔍 Product Quality</h3>
-
-<b>Think like a user. Question like an engineer.</b>
-
-- 사용자 관점의 시나리오 검증
-- 탐색적 테스트 및 예외 상황 검증
-- 결함 분석, 재현 및 재발 방지 검증
-- 데이터 정합성 및 서비스 연동 검증
-- Web / Mobile / API 품질 검증
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<sub>03 — PROCESS</sub>
-
-<h3>🤝 QA Enablement</h3>
-
-<b>Make quality a shared responsibility.</b>
-
-- QA 프로세스 구축 및 개선
-- 테스트 자산 관리 및 문서 표준화
-- Quality Gate 및 결함 관리 체계
-- 유관 부서와의 커뮤니케이션 개선
-- QA팀 운영, 온보딩 및 지식 공유
-
-</td>
-<td width="50%" valign="top">
-
-<sub>04 — TECHNOLOGY</sub>
-
-<h3>⚙️ AI & Automation</h3>
-
-<b>Automate with purpose.</b>
-
-- Mobile / Web E2E 테스트 자동화
-- API 및 성능 테스트 자동화
-- AI 기반 테스트 설계 및 품질 평가
-- 반복 검증과 테스트 결과 분석
-- QA 업무 개선을 위한 도구 개발
-
-</td>
-</tr>
-</table>
-
 ---
-
-<!-- ==================== EXPERIENCE ==================== -->
-
-## 04 &nbsp; / &nbsp; Professional Journey
-
-<sub>DIFFERENT PRODUCTS. DIFFERENT RISKS. ONE QUALITY MINDSET.</sub>
 
 <br/>
 
-<table>
+<!-- ==================== 03 / EXPERTISE ==================== -->
 
-<tr>
-<td width="23%" align="center" valign="middle">
+<sub>03 / WHAT DEFINES ME</sub>
+
+## A quality-first mindset.
+
+### Understand deeply.
+
+<sub>PRODUCT UNDERSTANDING</sub>
+
+요구사항에 명시된 기능뿐 아니라 그 이면의 의도,
+사용자의 실제 행동과 제품의 구조를 이해합니다.
+
+`Requirement Analysis` `User Experience` `Domain Knowledge`
+
+### Question critically.
+
+<sub>RISK & QUALITY JUDGMENT</sub>
+
+정상적인 동작을 확인하는 것에 그치지 않고,
+발생 가능한 예외 상황과 검증되지 않은 영역을 탐색합니다.
+테스트 결과를 릴리즈 품질 판단의 근거로 활용합니다.
+
+`Risk-based Testing` `Exploratory Testing` `Release Readiness`
+
+### Improve collectively.
+
+<sub>PROCESS & COLLABORATION</sub>
+
+개인의 경험과 지식을 팀의 품질 자산으로 남기고,
+테스트 관리 기준과 협업 프로세스를 개선합니다.
+
+`QA Process` `Quality Gate` `Documentation` `Scrum`
+
+### Automate purposefully.
+
+<sub>AI & TEST AUTOMATION</sub>
+
+자동화 자체를 목표로 삼지 않습니다.
+반복적인 업무를 줄이고, 더 가치 있는 품질 검증에
+집중할 수 있는 환경을 만드는 데 기술을 활용합니다.
+
+`Test Automation` `AI-assisted QA` `LLM Evaluation`
+
+<br/>
+
+---
+
+<br/>
+
+<!-- ==================== 04 / EXPERIENCE ==================== -->
+
+<sub>04 / PROFESSIONAL JOURNEY</sub>
+
+## Different domains. One quality mindset.
+
+<br/>
+
+<!-- AhnLab Blockchain Company -->
 
 <a href="https://ahnlabblockchain.company/">
-<img width="150" src="https://ahnlabblockchain.company/images/abc_logo.png" alt="AhnLab Blockchain Company"/>
+  <img width="140" src="https://ahnlabblockchain.company/images/abc_logo.png" alt="AhnLab Blockchain Company"/>
 </a>
 
-<br/><br/>
+### AhnLab Blockchain Company
 
-<sub>2025.09 — Present</sub>
+<sub>2025.09 — Present · QA Engineer</sub>
 
-</td>
-<td width="77%" valign="top">
+**Klip Wallet · ABC WaaS**
 
-<h3>AhnLab Blockchain Company</h3>
+블록체인 지갑 및 멀티체인 서비스의 품질을 담당하며,
+제품의 안정성과 신뢰성을 높이기 위한
+테스트 전략과 품질 관리 체계를 개선하고 있습니다.
 
-<b>QA Engineer · Blockchain & Wallet</b>
-
-Klip Wallet · ABC WaaS
-
-- 블록체인 지갑 및 멀티체인 트랜잭션 품질 검증
-- 요구사항 분석, 리스크 기반 테스트 및 릴리즈 품질 관리
+- 지갑, 인증, 트랜잭션 및 디지털 자산 품질 검증
+- 리스크 기반 테스트 설계 및 릴리즈 품질 관리
 - 테스트 자산 관리 및 QA 프로세스 개선
-- AI 기반 테스트 설계, 자동화 및 품질 평가
+- AI 기반 테스트 설계, 실행 및 품질 평가
 
-<code>Blockchain</code>
-<code>Wallet</code>
-<code>Mobile</code>
-<code>API</code>
+`Blockchain` `Wallet` `Mobile` `API`
 
-</td>
-</tr>
+<br/>
 
-<tr>
-<td align="center" valign="middle">
+<!-- 3i Inc. -->
 
 <a href="https://3i.ai/">
-<img width="150" src="https://mma.prnewswire.com/media/1633116/image_1.jpg?p=facebook" alt="3i Inc."/>
+  <img width="140" src="https://mma.prnewswire.com/media/1633116/image_1.jpg?p=facebook" alt="3i Inc."/>
 </a>
 
-<br/><br/>
+### 3i Inc.
 
-<sub>2024.11 — 2025.09</sub>
+<sub>2024.11 — 2025.09 · QA Engineer</sub>
 
-</td>
-<td valign="top">
+**Beamo · Samsung SSV**
 
-<h3>3i Inc.</h3>
+디지털 트윈 및 스마트 건설 솔루션을 검증하며
+소프트웨어와 하드웨어가 결합된 서비스의
+사용자 경험과 품질을 관리했습니다.
 
-<b>QA Engineer · Digital Twin & SaaS</b>
-
-Beamo · Samsung SSV
-
-- 디지털 트윈 및 스마트 건설 솔루션 품질 검증
 - Web · Mobile · Hardware 연동 테스트
-- 실제 사용자 환경 및 업무 시나리오 기반 검증
+- 실제 사용자 환경 및 업무 시나리오 검증
 - 테스트 자산 재구성 및 QA 프로세스 표준화
 
-<code>Digital Twin</code>
-<code>SaaS</code>
-<code>Hardware Integration</code>
+`Digital Twin` `SaaS` `Hardware Integration`
 
-</td>
-</tr>
+<br/>
 
-<tr>
-<td align="center" valign="middle">
+<!-- Bullmarketlabs -->
 
-<img width="150" src="https://file.albamon.com/Albamon/Recruit/Photo/C-Photo-View?FN=2025%5C8%5C20%5CJK_CO_tmwesj25082016425897.png" alt="Bullmarketlabs"/>
+<img width="140" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEKH5RNaEjqA7y3eAsVOLugpF_cZCEeXsUKphZFunr8g&amp;s=10" alt="BMlabs — Bullmarketlabs"/>
 
-<br/><br/>
+### Bullmarketlabs
 
-<sub>2023.11 — 2024.09</sub>
+<sub>2023.11 — 2024.09 · QA Engineer</sub>
 
-</td>
-<td valign="top">
+**IMBX · Cryptocurrency Exchange**
 
-<h3>Bullmarketlabs</h3>
+금융 서비스에서 중요한 거래 데이터의 정합성과
+시스템 안정성을 중심으로 품질을 검증했습니다.
 
-<b>QA Engineer · Fintech & Cryptocurrency</b>
-
-IMBX · Cryptocurrency Exchange
-
-- 가상자산 거래소 및 거래 엔진 품질 검증
-- 주문, 체결 및 거래 데이터 정합성 검증
+- 주문, 체결 및 거래 엔진 품질 검증
 - API 기반 거래 시나리오 설계 및 자동화
 - 부하 테스트 및 시스템 안정성 검증
 
-<code>Fintech</code>
-<code>Trading Systems</code>
-<code>Performance Testing</code>
+`Fintech` `Trading Systems` `Data Integrity` `Performance`
 
-</td>
-</tr>
+<br/>
 
-<tr>
-<td align="center" valign="middle">
+<!-- Chilloen -->
 
-<img width="150" src="https://i.namu.wiki/i/oEVo2l3X4Y3PGSOd1ZFR5rNkevmS49aDXKZuSL8qDUEl4fMZYwC0kx82PrfIXjG32_cFDNQSkJzGJzc7R4he5TAROkRZzPY1UpD8XyySOpYr9f5VbEtUukLc8wmtkDSa5xksqAtGxDu-4F6TSdQUnw.webp" alt="Chilloen"/>
+<img width="140" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSBFQ2EkAw_VtUYfiC7ZZPB5gPVBWQvr8DJZv6w5IcRiQ&amp;s=10" alt="Chilloen"/>
 
-<br/><br/>
+### Chilloen
 
-<sub>2022.11 — 2023.11</sub>
+<sub>2022.11 — 2023.11 · QA Engineer / Scrum Master</sub>
 
-</td>
-<td valign="top">
+**KEENEAT · AI Music Platform**
 
-<h3>Chilloen</h3>
-
-<b>QA Engineer · Scrum Master</b>
-
-KEENEAT · AI Music Platform
+생성형 AI 서비스의 품질 평가를 경험하고,
+QA팀 운영 및 조직의 협업 환경을 개선했습니다.
 
 - AI 음악 생성 서비스 및 생성 결과물 품질 평가
-- Web 자동화 및 결제 E2E 테스트
+- Web 테스트 자동화 및 결제 E2E 검증
 - QA팀 운영 및 테스트 품질 기준 수립
-- Scrum 운영 및 협업 프로세스 개선
+- Scrum Master 역할 및 협업 프로세스 개선
 
-<code>Generative AI</code>
-<code>Quality Evaluation</code>
-<code>Scrum</code>
-
-</td>
-</tr>
-
-</table>
-
----
-
-<!-- ==================== INITIATIVES ==================== -->
-
-## 05 &nbsp; / &nbsp; Beyond Traditional QA
-
-<sub>BETTER QUESTIONS. BETTER TESTS. BETTER QUALITY.</sub>
+`Generative AI` `Quality Evaluation` `Scrum`
 
 <br/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+---
 
-<sub>01 — QUALITY STRATEGY</sub>
+<br/>
 
-<h3>🛡️ Product Quality & Risk Management</h3>
+<!-- ==================== 05 / INITIATIVES ==================== -->
 
-<img src="https://img.shields.io/badge/CORE_EXPERTISE-172e49?style=flat-square"/>
+<sub>05 / SELECTED INITIATIVES</sub>
 
-<br/><br/>
+## Better QA, beyond the test case.
 
-<b>Test what matters.</b>
+<br/>
 
-<p>
-제품의 요구사항과 사용자 경험을 이해하고,
-잠재적인 품질 리스크를 발견하며
-신뢰할 수 있는 릴리즈 품질을 판단합니다.
-</p>
+<sub>QUALITY STRATEGY · CORE EXPERTISE</sub>
 
-<p>
-단순한 테스트 케이스 수행보다
-무엇을 검증해야 하는지,
-무엇을 놓치고 있는지 고민합니다.
-</p>
+### Product Quality & Risk Management
 
-<code>Risk-based Testing</code>
-<code>Test Strategy</code>
-<code>Coverage</code>
-<code>Release Readiness</code>
+**Test what matters.**
 
-</td>
-<td width="50%" valign="top">
+제품의 요구사항, 사용자 경험, 데이터 정합성 및
+잠재적인 리스크를 고려하여 테스트 전략을 수립합니다.
 
-<sub>02 — INTELLIGENT TESTING</sub>
+테스트 수행량보다 검증의 목적과 신뢰성을 중요하게 생각하며,
+확인된 품질 수준과 남아 있는 위험을
+팀이 명확하게 이해할 수 있도록 합니다.
 
-<h3>🤖 QA Autopilot</h3>
+`Test Strategy` `Risk Analysis` `Coverage` `Release Readiness`
 
-<img src="https://img.shields.io/badge/IN_DEVELOPMENT-426b8c?style=flat-square"/>
+<br/>
 
-<br/><br/>
+<sub>QA ENABLEMENT · TEST MANAGEMENT</sub>
 
-<b>Explore intelligently. Verify reliably.</b>
+### Quest Pro
 
-<p>
-AI 에이전트를 활용한 테스트 탐색과
-실기기 기반 품질 검증 시스템을 연구하고 개발합니다.
-</p>
+**Make quality a shared asset.**
 
-<p>
-AI가 탐색한 테스트 경로를 기록하고 재사용하여,
-반복 검증 비용과 불확실성을 줄이는
-지속 가능한 자동화를 지향합니다.
-</p>
+파편화된 테스트 자산과 반복적인 관리 업무를 개선하기 위해
+직접 기획하고 구축한 테스트 관리 시스템입니다.
 
-<code>AI Agents</code>
-<code>Real Devices</code>
-<code>Test Automation</code>
-<code>Deterministic Replay</code>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<sub>03 — QA ENABLEMENT</sub>
-
-<h3>🧩 Quest Pro</h3>
-
-<img src="https://img.shields.io/badge/TEST_MANAGEMENT_SYSTEM-345a78?style=flat-square"/>
-
-<br/><br/>
-
-<b>Make quality a shared asset.</b>
-
-<p>
-QA 업무에서 발생하는 반복적인 관리 비용과
-파편화된 테스트 자산 문제를 해결하기 위해
-직접 구축한 Test Management System입니다.
-</p>
-
-<p>
 테스트 설계, 실행, 결과 분석 및 협업을 연결하여
-팀이 제품 품질에 더 집중할 수 있는 환경을 만듭니다.
-</p>
+QA 엔지니어가 제품 품질에 더 집중할 수 있는 환경을 만듭니다.
 
-<code>Test Management</code>
-<code>QA Infrastructure</code>
-<code>Collaboration</code>
-<code>Process Improvement</code>
-
-</td>
-<td width="50%" valign="top">
-
-<sub>04 — APPLIED RESEARCH</sub>
-
-<h3>🔬 AI Test Case Evaluation</h3>
-
-<img src="https://img.shields.io/badge/ONGOING_RESEARCH-426b8c?style=flat-square"/>
-
-<br/><br/>
-
-<b>Who tests the generated tests?</b>
-
-<p>
-AI가 생성한 테스트 케이스를
-그대로 신뢰할 수 있는지에 대한 질문에서 시작합니다.
-</p>
-
-<p>
-테스트 누락, 중복, 부정확한 기대 결과를 분석하고
-사람의 교차 검증과 품질 평가 기준을 통해
-AI 기반 테스트 설계의 신뢰성을 높입니다.
-</p>
-
-<code>LLM Evaluation</code>
-<code>Test Design</code>
-<code>Quality Assessment</code>
-<code>Human Review</code>
-
-</td>
-</tr>
-</table>
+`TMS` `QA Infrastructure` `Process Improvement`
 
 <br/>
 
-<details>
-<summary><b>Why I build QA tools</b></summary>
+<sub>INTELLIGENT TESTING · IN DEVELOPMENT</sub>
 
-<br/>
+### QA Autopilot
 
-QA를 수행하는 과정에서 반복되는 문제를 발견하면
-기존의 업무 방식으로 해결할 수 있는지 먼저 고민합니다.
+**Explore intelligently. Verify reliably.**
 
-자동화나 새로운 도구가 필요한 경우에는
-업무 특성과 실제 사용자 흐름을 고려하여 설계합니다.
+AI 에이전트를 활용하여 실제 모바일 기기를 탐색하고,
+검증한 경로를 기록하여 다시 실행할 수 있도록 만드는
+지능형 테스트 자동화 프로젝트입니다.
 
-도구를 만드는 것 자체가 목적이 아니라,
-QA 엔지니어가 제품을 더 깊게 이해하고
-중요한 리스크를 검증할 수 있는 시간을 확보하는 것이 목적입니다.
-
-</details>
-
-<br/>
-
-<div align="center">
-
-**Technology supports quality. Judgment defines it.**
-
-<sub>기술은 품질을 지원하고, 판단은 품질의 기준을 결정합니다.</sub>
-
-</div>
-
----
-
-<!-- ==================== TECH STACK ==================== -->
-
-## 06 &nbsp; / &nbsp; Tools & Technologies
-
-<sub>TECHNOLOGY IS A MEANS, QUALITY IS THE GOAL.</sub>
-
-<br/>
-
-<div align="center">
-
-<h3>Testing & Automation</h3>
-
-<img src="https://skillicons.dev/icons?i=python,selenium,postman&theme=dark" alt="Testing Tools"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Appium-172e49?style=for-the-badge&logo=appium&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pytest-345a78?style=for-the-badge&logo=pytest&logoColor=white"/>
-<img src="https://img.shields.io/badge/Playwright-426b8c?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Allure-172e49?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Locust-345a78?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/JMeter-426b8c?style=for-the-badge&logo=apachejmeter&logoColor=white"/>
-
-<br/>
-
-<h3>AI & Intelligent Testing</h3>
-
-<img src="https://img.shields.io/badge/LLM-172e49?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Agents-345a78?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Prompt_Engineering-426b8c?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/AI_Evaluation-172e49?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Context_Engineering-345a78?style=for-the-badge"/>
-
-<br/>
-
-<h3>Test Management & Collaboration</h3>
-
-<img src="https://img.shields.io/badge/Jira-172e49?style=for-the-badge&logo=jira&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linear-345a78?style=for-the-badge&logo=linear&logoColor=white"/>
-<img src="https://img.shields.io/badge/Qase-426b8c?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Confluence-172e49?style=for-the-badge&logo=confluence&logoColor=white"/>
-<img src="https://img.shields.io/badge/Slack-345a78?style=for-the-badge&logo=slack&logoColor=white"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=figma,notion&theme=dark" alt="Collaboration Tools"/>
-
-<br/>
-
-<h3>Development & Infrastructure</h3>
-
-<img src="https://skillicons.dev/icons?i=js,ts,java,react,nodejs,electron,postgres&theme=dark&perline=7" alt="Development Tools"/>
-
-<br/><br/>
-
-<img src="https://skillicons.dev/icons?i=docker,jenkins,github,githubactions,linux,vscode&theme=dark" alt="Infrastructure Tools"/>
-
-</div>
-
----
-
-<!-- ==================== QUALITY PHILOSOPHY ==================== -->
-
-## 07 &nbsp; / &nbsp; How I Think About Quality
-
-<sub>QUESTIONS I KEEP ASKING.</sub>
-
-<br/>
-
-| Perspective | Question |
-|:---|:---|
-| **User Experience** | 실제 사용자의 관점에서도 정상적인 서비스인가? |
-| **Risk** | 어떤 문제가 발생할 수 있고, 그 영향은 얼마나 큰가? |
-| **Coverage** | 확인한 것뿐 아니라 확인하지 못한 것도 알고 있는가? |
-| **Evidence** | 테스트 결과를 뒷받침하는 충분한 근거가 있는가? |
-| **Release** | 현재 확인된 품질 수준으로 배포를 판단할 수 있는가? |
-| **Automation** | 자동화한 테스트의 결과를 충분히 신뢰할 수 있는가? |
-| **AI** | AI가 생성한 테스트의 품질은 누가, 어떻게 검증하는가? |
-| **Collaboration** | 개인의 경험을 팀의 지속 가능한 품질 자산으로 남길 수 있는가? |
-
-<br/>
-
-<details>
-<summary><b>My approach to the quality lifecycle</b></summary>
-
-<br/>
+AI가 잘하는 탐색과 분석,
+기존 자동화가 잘하는 반복 실행을 결합하여
+지속 가능한 품질 검증 환경을 구축하고 있습니다.
 
 ```mermaid
-flowchart TD
-    A["Understand the Product"] --> B["Identify Quality Risks"]
-    B --> C["Design the Test Strategy"]
-    C --> D["Execute & Explore"]
-    D --> E["Analyze the Evidence"]
-    E --> F{"Release Readiness"}
-    F -->|"Acceptable Risk"| G["Release & Monitor"]
-    F -->|"Unacceptable Risk"| H["Improve & Revalidate"]
-    H --> C
-    G --> I["Continuous Improvement"]
-    I --> A
+flowchart LR
+    A["AI Explore"] --> B["Record"]
+    B --> C["Replay"]
+    C --> D["Verify"]
 
-    classDef navy fill:#172e49,stroke:#426b8c,color:#ffffff
-    classDef ice fill:#dcecf7,stroke:#8eb5d1,color:#172e49
-    classDef middle fill:#345a78,stroke:#8eb5d1,color:#ffffff
+    classDef navy fill:#203b56,stroke:#648fb5,color:#ffffff
+    classDef ice fill:#dcecf7,stroke:#648fb5,color:#203b56
 
-    class A,B,C,D,E navy
-    class F middle
-    class G,H,I ice
+    class A,B navy
+    class C,D ice
 ```
 
-테스트 결과는 단순히 Pass와 Fail을 기록하는 것이 아니라,
-제품의 현재 품질 수준과 남아 있는 리스크를
-이해할 수 있는 근거가 되어야 한다고 생각합니다.
-
-</details>
+`AI Agents` `Real Devices` `State Modeling` `Repeatable Execution`
 
 <br/>
 
-<div align="center">
+<sub>APPLIED RESEARCH · ONGOING</sub>
 
-**Quality is not a final checkpoint.**
+### AI Test Case Evaluation
 
-**It's a shared responsibility throughout the product lifecycle.**
+**Who tests the generated tests?**
 
-</div>
+AI가 생성한 테스트 케이스를
+그대로 신뢰할 수 있는가에 대한 질문에서 시작합니다.
+
+테스트 누락, 중복, 정확성 및 기대 결과의 적절성을 분석하고,
+사람의 교차 검증을 통해 신뢰할 수 있는
+AI 기반 테스트 설계 방법을 연구합니다.
+
+`LLM Evaluation` `Test Design` `Human Review`
+
+<br/>
 
 ---
 
-<!-- ==================== INTERESTS ==================== -->
+<br/>
 
-## 08 &nbsp; / &nbsp; Currently Exploring
+<!-- ==================== 06 / TOOLKIT ==================== -->
 
-<sub>QUALITY IS A CONTINUOUS QUESTION.</sub>
+<sub>06 / ENGINEERING TOOLKIT</sub>
+
+## Technology is a means, quality is the goal.
 
 <br/>
 
-| Area | What I'm Exploring |
-|:---|:---|
-| 🛡️ **Quality Strategy** | 제품의 특성과 리스크에 적합한 테스트 전략 |
-| 🔍 **Exploratory Testing** | 정형화된 테스트 케이스가 놓치는 품질 문제의 발견 |
-| 📊 **Quality Metrics** | 테스트 수행량이 아닌 실질적인 제품 품질을 평가하는 지표 |
-| 🧩 **QA Enablement** | 개인의 QA 경험을 조직의 지속 가능한 품질 자산으로 전환 |
-| 🤖 **QA Autopilot** | AI 기반 테스트 탐색과 신뢰할 수 있는 반복 검증 |
-| 🔬 **AI Quality Evaluation** | AI가 생성한 테스트 결과의 신뢰성과 평가 방법 |
-| 🤝 **Human-in-the-loop QA** | AI의 효율성과 QA 엔지니어의 판단력을 결합하는 방법 |
+### Testing & Automation
+
+<img src="https://skillicons.dev/icons?i=python,selenium,postman&theme=dark" alt="Testing Stack"/>
 
 <br/>
 
-<div align="center">
+<img src="https://img.shields.io/badge/Appium-172e49?style=flat-square&logo=appium&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pytest-345a78?style=flat-square&logo=pytest&logoColor=white"/>
+<img src="https://img.shields.io/badge/Playwright-426b8c?style=flat-square"/>
+<img src="https://img.shields.io/badge/Allure-172e49?style=flat-square"/>
+<img src="https://img.shields.io/badge/Locust-345a78?style=flat-square"/>
+<img src="https://img.shields.io/badge/JMeter-426b8c?style=flat-square&logo=apachejmeter&logoColor=white"/>
 
-**Better testing starts with better questions, not more test cases.**
+### Quality Management & Collaboration
 
-</div>
-
----
-
-<!-- ==================== RECOGNITION ==================== -->
-
-## 09 &nbsp; / &nbsp; Recognition & Beyond
-
-<sub>ALWAYS LEARNING. ALWAYS QUESTIONING.</sub>
+<img src="https://skillicons.dev/icons?i=figma,notion&theme=dark" alt="Collaboration Stack"/>
 
 <br/>
 
-<table>
-<tr>
-<td width="15%" align="center">
+<img src="https://img.shields.io/badge/Jira-172e49?style=flat-square&logo=jira&logoColor=white"/>
+<img src="https://img.shields.io/badge/Linear-345a78?style=flat-square&logo=linear&logoColor=white"/>
+<img src="https://img.shields.io/badge/Qase-426b8c?style=flat-square"/>
+<img src="https://img.shields.io/badge/Confluence-172e49?style=flat-square&logo=confluence&logoColor=white"/>
+<img src="https://img.shields.io/badge/Slack-345a78?style=flat-square&logo=slack&logoColor=white"/>
 
-<h3>2026</h3>
+### AI & Intelligent Testing
 
-🎙️
+<img src="https://img.shields.io/badge/AI_Agents-172e49?style=flat-square"/>
+<img src="https://img.shields.io/badge/LLM_Evaluation-345a78?style=flat-square"/>
+<img src="https://img.shields.io/badge/Prompt_Engineering-426b8c?style=flat-square"/>
+<img src="https://img.shields.io/badge/Context_Engineering-172e49?style=flat-square"/>
+<img src="https://img.shields.io/badge/Human--in--the--loop-345a78?style=flat-square"/>
 
-</td>
-<td>
+### Development & Infrastructure
 
-<b>Speaker — 5th QA Korea Conference</b>
-
-<br/>
-
-AI를 활용해 QA가 더 잘할 수 있는 것에 집중하기
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-<h3>2021</h3>
-
-🏆
-
-</td>
-<td>
-
-<b>Grand Prize — 실감콘텐츠 경진대회</b>
+<img src="https://skillicons.dev/icons?i=ts,js,java,react,nodejs,electron,postgres&theme=dark&perline=7" alt="Development Stack"/>
 
 <br/>
 
-Immersive Content Competition
-
-</td>
-</tr>
-<tr>
-<td align="center">
-
-🎓
-
-</td>
-<td>
-
-<b>B.S. in Computer Science</b>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<div align="center">
-
-<h3>Beyond the Work</h3>
-
-<img src="https://img.shields.io/badge/Bowling-172e49?style=for-the-badge&logoColor=white"/>
-<img src="https://img.shields.io/badge/Continuous_Learning-345a78?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Curiosity-426b8c?style=for-the-badge"/>
+<img src="https://skillicons.dev/icons?i=docker,jenkins,github,githubactions,linux,vscode&theme=dark" alt="Infrastructure Stack"/>
 
 <br/><br/>
 
-🎳 &nbsp; · &nbsp; 📚 &nbsp; · &nbsp; ☕ &nbsp; · &nbsp; ❄️
+---
 
-<sub>Always curious about how things work.</sub>
+<br/>
 
-</div>
+<!-- ==================== 07 / RECOGNITION ==================== -->
+
+<sub>07 / RECOGNITION & BEYOND</sub>
+
+## Always learning. Always questioning.
+
+**🏆 Grand Prize — 실감콘텐츠 경진대회**
+
+<sub>2021 · Immersive Content Competition</sub>
+
+**🎓 B.S. in Computer Science**
+
+**🎳 Bowling Enthusiast**
+
+<br/>
+
+<details>
+<summary><b>Questions I keep asking</b></summary>
+
+<br/>
+
+- 실제 사용자의 관점에서도 충분히 좋은 제품인가?
+- 테스트를 통과했다는 사실만으로 품질을 신뢰할 수 있는가?
+- 우리가 아직 검증하지 못한 리스크는 무엇인가?
+- 테스트 수행량보다 의미 있는 품질 지표는 무엇인가?
+- AI가 생성한 테스트의 품질은 어떻게 평가해야 하는가?
+- QA 엔지니어가 본연의 업무에 집중하려면 무엇을 개선해야 하는가?
+
+</details>
+
+<br/><br/>
 
 ---
 
@@ -762,42 +454,37 @@ Immersive Content Competition
 
 <sub>MY QUALITY PHILOSOPHY</sub>
 
-<h2>Automate the repetition.<br/>Preserve the judgment.</h2>
+<h1>Automate the repetition.<br/>Preserve the judgment.</h1>
 
-<p>
 반복은 시스템에 맡기고,<br/>
 사람은 더 중요한 품질 판단에 집중할 수 있도록.
-</p>
 
-<br/>
+<br/><br/>
 
-<b>Technology changes.<br/>
-The responsibility for quality remains.</b>
+<sub>Technology changes.<br/>The responsibility for quality remains.</sub>
 
 <br/><br/>
 
 <a href="mailto:rlacldns1123@naver.com">
-<img src="https://img.shields.io/badge/Let's_Connect-172e49?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-172e49?style=flat-square&logo=gmail&logoColor=white"/>
 </a>
 <a href="https://www.linkedin.com/in/chiun-kim">
-<img src="https://img.shields.io/badge/LinkedIn-426b8c?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-345a78?style=flat-square&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/Kimchiun">
-<img src="https://img.shields.io/badge/GitHub-0b1628?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-101e32?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-❄️ ────────── ✦ ────────── ❄️
+❄️ &nbsp; ────────── &nbsp; ✦ &nbsp; ────────── &nbsp; ❄️
 
 <br/><br/>
 
-<sub>Designed with curiosity, built with purpose.</sub>
+<sub>Designed with curiosity. Driven by quality.</sub>
 
 <br/>
 
-<sub>Thank you for stopping by.</sub>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:dcecf7,25:8eb5d1,50:345a78,75:172e49,100:0b1628&height=140&section=footer" alt="Winter footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:dcecf7,25:8eb5d1,50:345a78,75:203b56,100:101e32&height=140&section=footer" alt="Winter Footer"/>
 
 </div>
